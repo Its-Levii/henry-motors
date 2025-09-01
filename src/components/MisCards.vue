@@ -68,7 +68,7 @@ export default {
 }
 
 .card {
-  background-color: #111; /* fondo negro */
+  background-color: #111;
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 4px 12px rgba(0,0,0,0.8);
@@ -78,7 +78,7 @@ export default {
 
 .card:hover {
   transform: translateY(-8px);
-  border-color: #e63946; /* borde rojo brillante */
+  border-color: #e63946;
   box-shadow: 0 8px 20px rgba(230, 57, 70, 0.6);
   cursor: pointer;
 }
@@ -98,7 +98,7 @@ export default {
 }
 
 .card:hover .imagen-card {
-  transform: scale(1.08); /* zoom elegante */
+  transform: scale(1.08);
 }
 
 .name-card-float {
@@ -134,7 +134,7 @@ export default {
 }
 
 .component-detail h3 {
-  color: #e63946; /* precio en rojo */
+  color: #e63946;
   font-size: 1.5rem;
   margin-bottom: 0.5rem;
 }

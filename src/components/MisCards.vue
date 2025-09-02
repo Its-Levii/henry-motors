@@ -28,7 +28,10 @@ export default {
           { codigo: "6", nombre: "BMW", imagen: "bmw.jpg", modelo: "M4 Competition", precio: "USD $120.000", masVendido: false, velMax: 290 },
           { codigo: "7", nombre: "Mercedes-Benz", imagen: "mercedes.jpg", modelo: "AMG GT", precio: "USD $150.000", masVendido: false, velMax: 304 },
           { codigo: "8", nombre: "Audi", imagen: "audi.jpg", modelo: "R8 V10", precio: "USD $180.000", masVendido: false, velMax: 330 },
-          { codigo: "9", nombre: "Aston Martin", imagen: "astonmartin.jpg", modelo: "DB11", precio: "USD $220.000", masVendido: false, velMax: 322 }
+          { codigo: "9", nombre: "Aston Martin", imagen: "astonmartin.jpg", modelo: "DB11", precio: "USD $220.000", masVendido: false, velMax: 322 },
+          { codigo: "10", nombre: "Maserati", imagen: "maserati.jpg", modelo: "GranTurismo", precio: "USD $160.000", masVendido: false, velMax: 300 },
+          { codigo: "11", nombre: "Lexus", imagen: "lexus.jpg", modelo: "LC 500", precio: "USD $100.000", masVendido: false, velMax: 270 },
+          { codigo: "12", nombre: "Ford", imagen: "ford.jpg", modelo: "GT", precio: "USD $500.000", masVendido: false, velMax: 348 }
 ]
 
         }
